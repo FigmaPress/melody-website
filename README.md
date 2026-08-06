@@ -13,13 +13,25 @@ A responsive multi-page violin-themed website built with HTML5 and CSS3. The pro
 - HTML5
 - CSS3
 
-## Screenshot
+## 📸 Screenshots
 
-![About Page](assets/images/about-screen.png)
+### Home Page
 
+![Home Page](screenshots/home-screen.png)
+
+### About Page
+
+![About Page](screenshots/about-screen.png)
+
+### Events Page
+
+![Events Page](screenshots/events-screen1.png)
+
+### More Events
+
+![More Events](screenshots/events-screen2.png)
 ## Live Demo
-
-https://YOUR_USERNAME.github.io/melody-website/
+(https://github.com/FigmaPress/melody-website)
 
 ## Project Structure
 
