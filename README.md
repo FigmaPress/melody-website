@@ -29,7 +29,7 @@ A responsive multi-page violin-themed website built with HTML5 and CSS3. The pro
 
 ### About Page
 
-![About Screen](about-screen.png)
+![About Screen](Users\afra\Pictures\Screenshots\about screen.png)
 
 ## Features
 
